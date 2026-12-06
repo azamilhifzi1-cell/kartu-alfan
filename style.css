@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background-color: #e5e7eb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 360px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+.header h1 {
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+.content {
+    padding: 25px;
+    text-align: center;
+}
+
+.foto {
+    width: 130px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #2563eb;
+    border-radius: 10px;
+}
+
+.content h2 {
+    color: #172554;
+    font-size: 23px;
+    margin-top: 18px;
+}
+
+.status {
+    color: #2563eb;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.biodata {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.biodata p {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+}
+
+.biodata strong {
+    float: right;
+    text-align: right;
+}
+
+.footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
